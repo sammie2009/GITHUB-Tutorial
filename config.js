@@ -1,3 +1,3 @@
-console.log('index.js')
+console.log('change.js')
 
-console.log('version 2a')
+console.log('version 3')
